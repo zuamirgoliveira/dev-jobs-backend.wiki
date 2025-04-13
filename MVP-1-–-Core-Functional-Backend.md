@@ -17,34 +17,34 @@ Deliver the essential backend capabilities to:
 
 ## 📋 User Stories
 
-### 1. User Registration  
+### DEJ-1: User Registration  
 **As** a new user, **I want** to sign up with email and password, **so that** I can access the platform.
 
-### 2. User Login/Logout  
+### DEJ-2: User Login/Logout  
 **As** a registered user, **I want** to login and logout securely, **so that** I can manage my profile.
 
-### 3. Candidate Profile  
+### DEJ-3: Candidate Profile  
 **As** a candidate, **I want** to create and update my profile, **so that** recruiters can find me.
 
-### 4. Job Posting  
+### DEJ-4: Job Posting  
 **As** a recruiter, **I want** to create job listings, **so that** I can attract suitable candidates.
 
-### 5. Job Listing & Search  
+### DEJ-5: Job Listing & Search  
 **As** any user, **I want** to browse and filter jobs, **so that** I can explore opportunities.
 
-### 6. Job Details  
+### DEJ-6: Job Details  
 **As** a candidate, **I want** to view job details, **so that** I understand if it matches my interest.
 
-### 7. Job Application  
+### DEJ-7: Job Application  
 **As** a candidate, **I want** to apply to a job with one click, **so that** I can express interest.
 
-### 8. Recruiter Dashboard  
+### DEJ-8: Recruiter Dashboard  
 **As** a recruiter, **I want** to see who applied to my jobs, **so that** I can follow up.
 
-### 9. Job Edit/Delete  
+### DEJ-9: Job Edit/Delete  
 **As** a recruiter, **I want** to edit or remove jobs, **so that** I keep the listings relevant.
 
-### 10. Backend Security (Basic)  
+### DEJ-10: Backend Security (Basic)  
 **As** a developer, **I want** the system to have authentication and validation, **so that** the platform is secure.
 
 ---
